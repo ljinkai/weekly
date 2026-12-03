@@ -9,6 +9,10 @@
 
 
 
+
+### 十二月
+
+* [第 168 期: 预算管理，月入2万美元](https://github.com/ljinkai/weekly/blob/main/2026/issue-168.md)
 ### 十一月
 
 
