@@ -16,6 +16,8 @@
 
 
 
+
+* [第 172 期: 一款关键词工具，收入接近3万美元](https://github.com/ljinkai/weekly/blob/main/2026/issue-172.md)
 * [第 171 期: 一句提示生成落地页，月入5万美元](https://github.com/ljinkai/weekly/blob/main/2026/issue-171.md)
 * [第 170 期: 邮件工具2个月收入7773美元](https://github.com/ljinkai/weekly/blob/main/2026/issue-170.md)
 * [第 169 期: 付费插队做到3万美元每月](https://github.com/ljinkai/weekly/blob/main/2026/issue-169.md)
